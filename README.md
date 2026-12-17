@@ -1,13 +1,28 @@
 # SkyDive-Awesome
 
+![SkyDive-Awesome — Streaming Computer-Use Agents](assets/hero.svg)
+
 <p align="center">
   <strong>A field guide to streaming computer-use agents</strong><br/>
   From OpenAI Skydive to open-source desktop agents, local runtimes, MCP tools, and evaluation.
 </p>
 <p align="center"><a href="CONTRIBUTING.md">Contributing</a> · <a href="docs/architecture.md">Architecture</a> · <a href="docs/benchmarks.md">Benchmarks</a></p>
-<p align="center"><img alt="Awesome list" src="https://awesome.re/badge.svg"/> <img alt="Curated" src="https://img.shields.io/badge/list-curated-6c5ce7"/> <img alt="License" src="https://img.shields.io/badge/license-MIT-2ea44f"/></p>
+<p align="center">
+  <img alt="Awesome list" src="https://awesome.re/badge.svg"/>
+  <img alt="Curated" src="https://img.shields.io/badge/status-curated-7c3aed?style=for-the-badge"/>
+  <img alt="English" src="https://img.shields.io/badge/docs-English-2563eb?style=for-the-badge"/>
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-059669?style=for-the-badge"/>
+  <img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-f97316?style=for-the-badge"/>
+</p>
 
 > A practical, community-curated map of software that can perceive and operate a computer through a browser, desktop, or other interactive environment. We distinguish shipping products from research systems, open code from open model weights, and live-streaming interfaces from screenshot/action loops.
+
+## Explore the ecosystem
+
+| <div align="center">🧠 **Agents**</div> | <div align="center">🖥️ **Desktop**</div> | <div align="center">🌐 **Browser**</div> | <div align="center">⚡ **Native tools**</div> | <div align="center">🔌 **MCP**</div> | <div align="center">📊 **Benchmarks**</div> |
+|---|---|---|---|---|---|
+| Planning and reasoning systems | GUI automation clients | Web interaction and workflows | Fast OS-level control | Tool integrations | Reproducible evaluation |
+| [Browse ↓](#flagship-agents-and-platforms) | [Browse ↓](#cross-platform-desktop-and-computer-use-clients) | [Browse ↓](#local-first-and-self-hostable-tools) | [Browse ↓](#fast-and-native-interaction-layers) | [Browse ↓](#mcp-integrations-and-robotics-extensions) | [Browse ↓](#benchmarks-and-evaluation) |
 
 ## What is computer use?
 
@@ -46,7 +61,7 @@ A computer-use agent turns a natural-language goal into actions in an interactiv
 - [Responsible operation](#responsible-operation)
 - [How to contribute](#how-to-contribute)
 
-## Flagship agents and platforms
+## 🧠 Flagship agents and platforms
 
 These projects provide an agent, a broader platform, or a substantial research implementation. They are not equivalent: some focus on Windows, some on browsers, and some on general desktop tasks.
 
@@ -59,7 +74,7 @@ These projects provide an agent, a broader platform, or a substantial research i
 - **[Browser Use](https://github.com/browser-use/browser-use)** — Python library for browser agents. A strong starting point when the target is a website rather than a native application.
 - **[OpenHands](https://github.com/All-Hands-AI/OpenHands)** — Agent platform focused on software engineering. It uses terminals, browsers and tools, but is not a dedicated general-purpose desktop-control stack.
 
-## Cross-platform desktop and computer-use clients
+## 🖥️ Cross-platform desktop and computer-use clients
 
 “Cross-platform” may refer to the client UI, agent runtime, or low-level input provider. Check the support matrix before assuming all three work on every OS.
 
@@ -68,7 +83,7 @@ These projects provide an agent, a broader platform, or a substantial research i
 - **[Hybrid Computer Use](https://github.com/microsoft/Hybrid-Computer-Use)** — Native providers for Linux (X11), macOS and Windows, exposed through MCP. It combines accessibility-tree operations with visual interaction; it is an interaction layer, not a standalone reasoning model.
 - **[OpenAdapt](https://github.com/OpenAdaptAI/OpenAdapt)** — Open-source work exploring learning and automation from demonstrations. Verify current platform status and project activity before production use.
 
-## Local-first and self-hostable tools
+## 🏠 Local-first and self-hostable tools
 
 Local-first means some or all execution can run on infrastructure you control. It does **not** guarantee that every model, dependency, telemetry path, or optional cloud feature is local.
 
@@ -79,7 +94,7 @@ Local-first means some or all execution can run on infrastructure you control. I
 - **[PyAutoGUI](https://github.com/asweigart/pyautogui)** — Python library for local mouse, keyboard and screenshot automation. It is an automation primitive, not an autonomous agent.
 - **[RobotJS](https://github.com/octalmage/robotjs)** — Node.js native desktop automation library. Check maintenance and platform compatibility for your target.
 
-## Fast and native interaction layers
+## ⚡ Fast and native interaction layers
 
 These projects are useful building blocks when latency, reliable input, accessibility semantics or platform integration matter. “Fast” is workload-dependent; compare end-to-end task latency rather than assuming a native binding makes the whole agent faster.
 
@@ -89,7 +104,7 @@ These projects are useful building blocks when latency, reliable input, accessib
 - **[RobotJS](https://github.com/octalmage/robotjs)** — Native Node.js bindings for desktop input and screen operations.
 - **[PyAutoGUI](https://github.com/asweigart/pyautogui)** — Python API for basic desktop automation; coordinate-driven actions can be fragile when windows move or layouts change.
 
-## MCP, integrations and robotics extensions
+## 🔌 MCP, integrations and robotics extensions
 
 MCP (Model Context Protocol) standardizes how an agent discovers and calls tools. An MCP server is an integration surface; it does not by itself provide planning, visual understanding or safe autonomy.
 
@@ -108,7 +123,7 @@ These are related through perception, action spaces, simulation or embodied cont
 - **[ROS 2](https://github.com/ros2/ros2)** — Robotics middleware and ecosystem.
 - **[RoboCasa](https://github.com/robocasa/robocasa)** — Simulation environments for household robotics research.
 
-## Architecture patterns
+## 🏗️ Architecture patterns
 
 Most systems combine these layers:
 
@@ -130,7 +145,7 @@ Most systems combine these layers:
 
 See [docs/architecture.md](docs/architecture.md) for a design checklist.
 
-## Benchmarks and evaluation
+## 📊 Benchmarks and evaluation
 
 Benchmarks help characterize capabilities; they are not universal leaderboards. Scores are comparable only when benchmark version, task set, environment, model, harness, step budget and scoring metric match.
 
@@ -145,7 +160,7 @@ Benchmarks help characterize capabilities; they are not universal leaderboards. 
 
 For every reported result, include benchmark/version, task count, OS and app environment, model and agent commit, success metric, step/time budget, cost methodology, retries and independent reproduction status. See [docs/benchmarks.md](docs/benchmarks.md).
 
-## Guides and documentation
+## 📚 Guides and documentation
 
 - [OpenAI — Meet Skydive](https://openai.com/index/meet-skydive/) — Official product overview and streaming interaction description.
 - [Microsoft — Hybrid Computer Use](https://github.com/microsoft/Hybrid-Computer-Use) — Code, setup and architecture for hybrid MCP-based desktop interaction.
@@ -154,7 +169,7 @@ For every reported result, include benchmark/version, task count, OS and app env
 - [OSWorld project](https://os-world.github.io/) — Benchmark design, tasks and evaluation.
 - [BrowserGym documentation](https://browsergym.readthedocs.io/) — Web-agent environments and tasks.
 
-## Choosing a project
+## 🧭 Choosing a project
 
 - **Want streaming desktop interaction?** Start with the official [Skydive announcement](https://openai.com/index/meet-skydive/) and check availability for your platform.
 - **Want an open research agent for desktop GUIs?** Compare [Agent S](https://github.com/engaotb/agent-s), [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) and [OpenCUA](https://github.com/xlang-ai/OpenCUA).
@@ -163,11 +178,11 @@ For every reported result, include benchmark/version, task count, OS and app env
 - **Need Windows application workflows?** Investigate [UFO](https://github.com/microsoft/UFO) and validate support for your target applications.
 - **Want local control?** Inspect model hosting, network calls, telemetry, permissions and data retention for every component; “open source” alone is not a privacy guarantee.
 
-## Responsible operation
+## 🛡️ Responsible operation
 
 Computer-use agents can make consequential changes. Experiment in a dedicated test account or disposable virtual machine. Keep credentials out of prompts and logs, restrict filesystem and network permissions, review actions that send messages or publish content, and require human confirmation before purchases, account changes, deletion or other irreversible operations. Treat on-screen content and downloaded files as untrusted input, and never let an agent bypass access controls.
 
-## How to contribute
+## 🤝 How to contribute
 
 Suggestions and corrections are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. The goal is a useful, maintained index—not the longest possible list.
 
