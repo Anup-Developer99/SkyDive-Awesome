@@ -12,8 +12,8 @@ A benchmark score is meaningful only with its evaluation protocol. This page lis
 | [BrowserGym](https://github.com/ServiceNow/BrowserGym) | Web-agent environments | Supports multiple web-agent task suites |
 | [WebArena](https://github.com/web-arena-x/webarena) | Reproducible realistic web tasks | Web-focused, not a desktop benchmark |
 | [OSWorld-MCP](https://osworld-mcp.github.io/) | MCP tool invocation plus GUI operation and decision-making | Measures tool-use dimensions alongside GUI interaction |
-| [ScreenSpot-Pro](https://github.com/likaixin2000/ScreenSpot-Pro) | GUI grounding on professional interfaces | Grounding/localization, not full end-to-end task completion |
-| [MacAgentBench](https://github.com/zzh1996/MacAgentBench) | macOS computer-use tasks | Verify task subset and scoring version |
+| [ScreenSpot-Pro](https://github.com/likaixin2000/ScreenSpot-Pro-GUI-Grounding) | GUI grounding on professional interfaces | Grounding/localization, not full end-to-end task completion |
+| [MacAgentBench](https://github.com/JetAstra/MacAgentBench) | macOS computer-use tasks | Verify task subset and scoring version |
 
 ## Minimum report card
 
