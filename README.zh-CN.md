@@ -20,9 +20,9 @@
 | 项目 | 类型 | 接口 / 环境 | 开放程度 | 适合场景 |
 |---|---|---|---|---|
 | [OpenAI Skydive](https://openai.com/index/meet-skydive/) | 实时桌面操控产品 | macOS 桌面应用；实时视觉/音频交互 | 专有产品 | 体验成熟的流式交互 |
-| [Agent S](https://github.com/SimularAI/Agent-S) | 通用计算机操控研究框架 | 桌面 GUI | 框架开源；模型和数据条款需单独核实 | 研究规划与 GUI 执行 |
+| [Agent S](https://github.com/engaotb/agent-s) | 通用计算机操控研究框架 | 桌面 GUI | 框架开源；模型和数据条款需单独核实 | 研究规划与 GUI 执行 |
 | [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) | GUI 智能体桌面客户端 | 桌面 GUI | 客户端开源；模型/服务条款各异 | 体验桌面智能体应用 |
-| [OpenCUA](https://github.com/XlangAI/OpenCUA) | 开放计算机操控研究生态 | 桌面 GUI | 代码、模型和数据分别核实 | 研究模型与数据流程 |
+| [OpenCUA](https://github.com/xlang-ai/OpenCUA) | 开放计算机操控研究生态 | 桌面 GUI | 代码、模型和数据分别核实 | 研究模型与数据流程 |
 | [UFO](https://github.com/microsoft/UFO) | Windows 智能体框架 | Windows 应用 | 框架开源 | Windows 原生工作流 |
 | [Browser Use](https://github.com/browser-use/browser-use) | 浏览器智能体库 | Web 浏览器 | 开源库 | 网站自动化 |
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) | 浏览器/工作流自动化平台 | Web 应用 | 核心开源；托管功能可能不同 | 可重复的 Web 流程 |
@@ -51,9 +51,9 @@
 这些项目提供智能体、综合平台或重要研究实现。它们并不完全相同：有些专注 Windows，有些专注浏览器，有些面向通用桌面任务。
 
 - **[OpenAI Skydive](https://openai.com/index/meet-skydive/)** — OpenAI 于 2026 年 12 月公布的 macOS 桌面体验。官方介绍了连续桌面视频输入、语音交互的流式音频、实时可见操作以及屏幕叠加层。它是专有产品，不是开源框架，也不是公开 API。平台支持和可用性请以官方公告为准。
-- **[Agent S](https://github.com/SimularAI/Agent-S)** — 面向真实桌面 GUI 操作的开源研究框架，适合研究规划、目标定位、交互和评测。请查看仓库确认当前版本及模型要求。
+- **[Agent S](https://github.com/engaotb/agent-s)** — 面向真实桌面 GUI 操作的开源研究框架，适合研究规划、目标定位、交互和评测。请查看仓库确认当前版本及模型要求。
 - **[UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop)** — 围绕 GUI 智能体工作流构建的桌面客户端。模型接入与部署方式取决于所配置的后端。
-- **[OpenCUA](https://github.com/XlangAI/OpenCUA)** — 开放计算机操控研究生态，涵盖智能体、模型、数据集和训练/评测工作。不同产物的许可证需要分别检查。
+- **[OpenCUA](https://github.com/xlang-ai/OpenCUA)** — 开放计算机操控研究生态，涵盖智能体、模型、数据集和训练/评测工作。不同产物的许可证需要分别检查。
 - **[UFO](https://github.com/microsoft/UFO)** — 面向 Windows 桌面应用的智能体框架，适合研究 Windows 原生和跨应用工作流。
 - **[Skyvern](https://github.com/Skyvern-AI/skyvern)** — 面向浏览器业务流程的自动化平台，更偏向 Web 工作流，而非通用桌面操控。
 - **[Browser Use](https://github.com/browser-use/browser-use)** — Python 浏览器智能体库。当目标是网站而不是任意原生应用时，这是一个很好的起点。
@@ -73,7 +73,7 @@
 本地优先意味着部分或全部执行可以在自己控制的基础设施上完成；这并不保证模型、依赖、遥测或可选云功能全部在本地运行。
 
 - **[UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop)** — 可配置受支持的模型后端；请确认选用的模型是在本地还是远程运行。
-- **[OpenCUA](https://github.com/XlangAI/OpenCUA)** — 可研究其已发布模型权重、数据和推理资源要求，以搭建自托管研究环境。
+- **[OpenCUA](https://github.com/xlang-ai/OpenCUA)** — 可研究其已发布模型权重、数据和推理资源要求，以搭建自托管研究环境。
 - **[Open Interpreter](https://github.com/OpenInterpreter/open-interpreter)** — 通过自然语言调用本地代码执行和计算机交互。执行权限与模型路由应分别配置。
 - **[OpenAdapt](https://github.com/OpenAdaptAI/OpenAdapt)** — 研究从示范中学习桌面工作流的工具。
 - **[PyAutoGUI](https://github.com/asweigart/pyautogui)** — Python 本地鼠标、键盘和截图自动化库。它是自动化基础组件，不是自主智能体。
@@ -140,8 +140,8 @@ MCP（Model Context Protocol，模型上下文协议）标准化智能体发现�
 - **[BrowserGym](https://github.com/ServiceNow/BrowserGym)** — Web 智能体统一环境与基准。
 - **[WebArena](https://github.com/web-arena-x/webarena)** — 可复现环境中的真实 Web 任务基准。
 - **[OSWorld-MCP](https://osworld-mcp.github.io/)** — 同时评估 MCP 工具调用、GUI 操作和决策能力。
-- **[ScreenSpot-Pro](https://github.com/likaixin2000/ScreenSpot-Pro)** — 面向专业界面的 GUI 目标定位基准。
-- **[MacAgentBench](https://github.com/zzh1996/MacAgentBench)** — macOS 计算机操控任务评测。
+- **[ScreenSpot-Pro](https://github.com/likaixin2000/ScreenSpot-Pro-GUI-Grounding)** — 面向专业界面的 GUI 目标定位基准。
+- **[MacAgentBench](https://github.com/JetAstra/MacAgentBench)** — macOS 计算机操控任务评测。
 
 发布结果时，至少报告：基准/版本、任务数量、操作系统与应用环境、模型和智能体提交版本、成功指标、步骤/时间预算、成本计算方法、重试次数，以及是否经过独立复现。详见 [docs/benchmarks.md](docs/benchmarks.md)。
 
@@ -157,7 +157,7 @@ MCP（Model Context Protocol，模型上下文协议）标准化智能体发现�
 ## 如何选择
 
 - **想体验流式桌面交互：** 从 [Skydive 官方公告](https://openai.com/index/meet-skydive/) 开始，并确认你的平台是否可用。
-- **想研究开源桌面 GUI 智能体：** 对比 [Agent S](https://github.com/SimularAI/Agent-S)、[UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) 和 [OpenCUA](https://github.com/XlangAI/OpenCUA)。
+- **想研究开源桌面 GUI 智能体：** 对比 [Agent S](https://github.com/engaotb/agent-s)、[UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) 和 [OpenCUA](https://github.com/xlang-ai/OpenCUA)。
 - **主要需要浏览器自动化：** 从 [Browser Use](https://github.com/browser-use/browser-use)、[Playwright](https://github.com/microsoft/playwright) 或 [Skyvern](https://github.com/Skyvern-AI/skyvern) 开始。
 - **已有智能体，只需要桌面工具：** 评估 [Hybrid Computer Use](https://github.com/microsoft/Hybrid-Computer-Use) 和 [Playwright MCP](https://github.com/microsoft/playwright-mcp)。
 - **需要 Windows 应用工作流：** 研究 [UFO](https://github.com/microsoft/UFO)，并针对目标应用验证支持情况。
