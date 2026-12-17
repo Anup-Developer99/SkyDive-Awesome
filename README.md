@@ -4,7 +4,7 @@
   <strong>A field guide to streaming computer-use agents</strong><br/>
   From OpenAI Skydive to open-source desktop agents, local runtimes, MCP tools, and evaluation.
 </p>
-<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
+<p align="center"><a href="CONTRIBUTING.md">Contributing</a> · <a href="docs/architecture.md">Architecture</a> · <a href="docs/benchmarks.md">Benchmarks</a></p>
 <p align="center"><img alt="Awesome list" src="https://awesome.re/badge.svg"/> <img alt="Curated" src="https://img.shields.io/badge/list-curated-6c5ce7"/> <img alt="License" src="https://img.shields.io/badge/license-MIT-2ea44f"/></p>
 
 > A practical, community-curated map of software that can perceive and operate a computer through a browser, desktop, or other interactive environment. We distinguish shipping products from research systems, open code from open model weights, and live-streaming interfaces from screenshot/action loops.
