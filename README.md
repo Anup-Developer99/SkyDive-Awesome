@@ -20,9 +20,9 @@ A computer-use agent turns a natural-language goal into actions in an interactiv
 | Project | What it is | Interface / environment | Openness | Good starting point for |
 |---|---|---|---|---|
 | [OpenAI Skydive](https://openai.com/index/meet-skydive/) | Product experience for real-time desktop computer use | macOS desktop app; live visual/audio interaction | Proprietary | Experiencing a polished streaming interaction |
-| [Agent S](https://github.com/SimularAI/Agent-S) | Research-oriented general computer-use agent | Desktop GUI | Open framework; model/data terms separate | Studying agent planning and GUI execution |
+| [Agent S](https://github.com/engaotb/agent-s) | Research-oriented general computer-use agent | Desktop GUI | Open framework; model/data terms separate | Studying agent planning and GUI execution |
 | [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) | Desktop application for GUI agents | Desktop GUI | Open client; model/service terms vary | Trying a desktop agent client |
-| [OpenCUA](https://github.com/XlangAI/OpenCUA) | Open computer-use research ecosystem | Desktop GUI | Code, models and data have separate terms | Studying open model/data pipelines |
+| [OpenCUA](https://github.com/xlang-ai/OpenCUA) | Open computer-use research ecosystem | Desktop GUI | Code, models and data have separate terms | Studying open model/data pipelines |
 | [UFO](https://github.com/microsoft/UFO) | Windows-focused agent framework | Windows applications | Open-source framework | Windows-native workflows |
 | [Browser Use](https://github.com/browser-use/browser-use) | Browser automation agent library | Web browser | Open-source library | Browser-first automation |
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) | Browser/workflow automation platform | Web applications | Open-source core; hosted features may differ | Repeatable web workflows |
@@ -51,9 +51,9 @@ A computer-use agent turns a natural-language goal into actions in an interactiv
 These projects provide an agent, a broader platform, or a substantial research implementation. They are not equivalent: some focus on Windows, some on browsers, and some on general desktop tasks.
 
 - **[OpenAI Skydive](https://openai.com/index/meet-skydive/)** — A macOS desktop experience announced in December 2026. OpenAI describes continuous desktop video input, streaming audio for voice interaction, visible real-time actions, and on-screen overlays. It is a proprietary product, not an open-source framework or public API. Check the official announcement for availability and platform support.
-- **[Agent S](https://github.com/SimularAI/Agent-S)** — Open research framework for agents operating real desktop GUIs. Useful for studying planning, grounding, interaction and evaluation. Check the repository for the active release and model requirements.
+- **[Agent S](https://github.com/engaotb/agent-s)** — Open research framework for agents operating real desktop GUIs. Useful for studying planning, grounding, interaction and evaluation. Check the repository for the active release and model requirements.
 - **[UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop)** — Desktop client for GUI-agent workflows. Model access and deployment options depend on the configured backend.
-- **[OpenCUA](https://github.com/XlangAI/OpenCUA)** — Open computer-use research ecosystem covering agents, models, datasets and training/evaluation. Review each artifact's license independently.
+- **[OpenCUA](https://github.com/xlang-ai/OpenCUA)** — Open computer-use research ecosystem covering agents, models, datasets and training/evaluation. Review each artifact's license independently.
 - **[UFO](https://github.com/microsoft/UFO)** — Windows-oriented framework for agents working with desktop applications and multi-app workflows.
 - **[Skyvern](https://github.com/Skyvern-AI/skyvern)** — Platform for automating browser-based business workflows; more web/workflow-centric than a universal desktop agent.
 - **[Browser Use](https://github.com/browser-use/browser-use)** — Python library for browser agents. A strong starting point when the target is a website rather than a native application.
@@ -73,7 +73,7 @@ These projects provide an agent, a broader platform, or a substantial research i
 Local-first means some or all execution can run on infrastructure you control. It does **not** guarantee that every model, dependency, telemetry path, or optional cloud feature is local.
 
 - **[UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop)** — Can be configured with supported model backends; verify whether the selected model runs locally or remotely.
-- **[OpenCUA](https://github.com/XlangAI/OpenCUA)** — Investigate released model weights, data and inference requirements for a self-hosted research setup.
+- **[OpenCUA](https://github.com/xlang-ai/OpenCUA)** — Investigate released model weights, data and inference requirements for a self-hosted research setup.
 - **[Open Interpreter](https://github.com/OpenInterpreter/open-interpreter)** — Natural-language interface to code execution and computer interaction. Treat execution permissions and model routing as separate configuration decisions.
 - **[OpenAdapt](https://github.com/OpenAdaptAI/OpenAdapt)** — Research and tooling around learning desktop workflows from demonstrations.
 - **[PyAutoGUI](https://github.com/asweigart/pyautogui)** — Python library for local mouse, keyboard and screenshot automation. It is an automation primitive, not an autonomous agent.
@@ -140,8 +140,8 @@ Benchmarks help characterize capabilities; they are not universal leaderboards. 
 - **[BrowserGym](https://github.com/ServiceNow/BrowserGym)** — Unified environments and benchmarks for web agents.
 - **[WebArena](https://github.com/web-arena-x/webarena)** — Benchmark for realistic web tasks in reproducible environments.
 - **[OSWorld-MCP](https://osworld-mcp.github.io/)** — Evaluates MCP tool invocation alongside GUI operation and decision-making.
-- **[ScreenSpot-Pro](https://github.com/likaixin2000/ScreenSpot-Pro)** — GUI grounding benchmark focused on professional interfaces.
-- **[MacAgentBench](https://github.com/zzh1996/MacAgentBench)** — Benchmarking computer-use agents on macOS tasks.
+- **[ScreenSpot-Pro](https://github.com/likaixin2000/ScreenSpot-Pro-GUI-Grounding)** — GUI grounding benchmark focused on professional interfaces.
+- **[MacAgentBench](https://github.com/JetAstra/MacAgentBench)** — Benchmarking computer-use agents on macOS tasks.
 
 For every reported result, include benchmark/version, task count, OS and app environment, model and agent commit, success metric, step/time budget, cost methodology, retries and independent reproduction status. See [docs/benchmarks.md](docs/benchmarks.md).
 
@@ -157,7 +157,7 @@ For every reported result, include benchmark/version, task count, OS and app env
 ## Choosing a project
 
 - **Want streaming desktop interaction?** Start with the official [Skydive announcement](https://openai.com/index/meet-skydive/) and check availability for your platform.
-- **Want an open research agent for desktop GUIs?** Compare [Agent S](https://github.com/SimularAI/Agent-S), [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) and [OpenCUA](https://github.com/XlangAI/OpenCUA).
+- **Want an open research agent for desktop GUIs?** Compare [Agent S](https://github.com/engaotb/agent-s), [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) and [OpenCUA](https://github.com/xlang-ai/OpenCUA).
 - **Mainly need browser automation?** Start with [Browser Use](https://github.com/browser-use/browser-use), [Playwright](https://github.com/microsoft/playwright) or [Skyvern](https://github.com/Skyvern-AI/skyvern).
 - **Already have an agent and need desktop tools?** Evaluate [Hybrid Computer Use](https://github.com/microsoft/Hybrid-Computer-Use) and [Playwright MCP](https://github.com/microsoft/playwright-mcp).
 - **Need Windows application workflows?** Investigate [UFO](https://github.com/microsoft/UFO) and validate support for your target applications.
