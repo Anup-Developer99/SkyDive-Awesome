@@ -91,6 +91,7 @@ Local-first means some or all execution can run on infrastructure you control. I
 - **[OpenCUA](https://github.com/xlang-ai/OpenCUA)** — Investigate released model weights, data and inference requirements for a self-hosted research setup.
 - **[Open Interpreter](https://github.com/OpenInterpreter/open-interpreter)** — Natural-language interface to code execution and computer interaction. Treat execution permissions and model routing as separate configuration decisions.
 - **[OpenAdapt](https://github.com/OpenAdaptAI/OpenAdapt)** — Research and tooling around learning desktop workflows from demonstrations.
+- **[Oxidive](https://github.com/nhtera/oxidive)** — Apache-2.0 menu-bar agent for macOS 14+ on Apple silicon that carries out voice or typed tasks through Accessibility and screenshots. The planner can run locally on Ollama or LM Studio, but the default is Gemini Live, which receives screenshots and control names while a task runs; it is in beta.
 - **[PyAutoGUI](https://github.com/asweigart/pyautogui)** — Python library for local mouse, keyboard and screenshot automation. It is an automation primitive, not an autonomous agent.
 - **[RobotJS](https://github.com/octalmage/robotjs)** — Node.js native desktop automation library. Check maintenance and platform compatibility for your target.
 
