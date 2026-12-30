@@ -157,6 +157,7 @@ Benchmarks help characterize capabilities; they are not universal leaderboards. 
 - **[OSWorld-MCP](https://osworld-mcp.github.io/)** — Evaluates MCP tool invocation alongside GUI operation and decision-making.
 - **[ScreenSpot-Pro](https://github.com/likaixin2000/ScreenSpot-Pro-GUI-Grounding)** — GUI grounding benchmark focused on professional interfaces.
 - **[MacAgentBench](https://github.com/JetAstra/MacAgentBench)** — Benchmarking computer-use agents on macOS tasks.
+- **[TickCUA Boards](https://huggingface.co/sungguk/TickCUA-0.2M)** — Tests whether an agent can act on a brief alert after a job list reorders in Chromium. The [code license](https://huggingface.co/sungguk/TickCUA-0.2M/blob/main/LICENSE) is MIT and the [boards](https://huggingface.co/datasets/sungguk/TickCUA-Boards) are CC BY 4.0.
 
 For every reported result, include benchmark/version, task count, OS and app environment, model and agent commit, success metric, step/time budget, cost methodology, retries and independent reproduction status. See [docs/benchmarks.md](docs/benchmarks.md).
 
