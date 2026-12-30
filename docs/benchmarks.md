@@ -14,6 +14,7 @@ A benchmark score is meaningful only with its evaluation protocol. This page lis
 | [OSWorld-MCP](https://osworld-mcp.github.io/) | MCP tool invocation plus GUI operation and decision-making | Measures tool-use dimensions alongside GUI interaction |
 | [ScreenSpot-Pro](https://github.com/likaixin2000/ScreenSpot-Pro-GUI-Grounding) | GUI grounding on professional interfaces | Grounding/localization, not full end-to-end task completion |
 | [MacAgentBench](https://github.com/JetAstra/MacAgentBench) | macOS computer-use tasks | Verify task subset and scoring version |
+| [TickCUA Boards](https://arxiv.org/abs/2612.44286) | Visual memory and click timing on a fixed job list | Score both alert orders within 600 ms of button enablement. Distinguish selecting a row from opening its report in Chromium. |
 
 ## Minimum report card
 
